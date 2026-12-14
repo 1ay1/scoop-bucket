@@ -1,12 +1,12 @@
 {
-    "version": "0.9.76",
+    "version": "0.9.77",
     "description": "Blazing-fast Claude in your terminal — single static binary, sandboxed by default, one-command SSH airgap. C++26 alternative to claude-code.",
     "homepage": "https://github.com/agentty-org/agentty",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/agentty-org/agentty/releases/download/v0.9.76/agentty-windows-x86_64.exe#/agentty.exe",
-            "hash": "6209f7a1c489c9de9d40c5de0ca6fb99d95d61cfabd27bab5394e46bf4e1f57e"
+            "url": "https://github.com/agentty-org/agentty/releases/download/v0.9.77/agentty-windows-x86_64.exe#/agentty.exe",
+            "hash": "eabadd0c4dd0655dec05b5fa2d29f9078d20590dbc3559e65aecd7e34f6541e9"
         }
     },
     "bin": "agentty.exe",
