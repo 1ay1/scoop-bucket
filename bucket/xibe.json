@@ -1,12 +1,12 @@
 {
-    "version": "0.9.88",
+    "version": "0.9.89",
     "description": "Blazing-fast Claude in your terminal — single static binary, sandboxed by default, one-command SSH airgap. C++26 alternative to claude-code.",
     "homepage": "https://github.com/xibe-ai/xibe",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xibe-ai/xibe/releases/download/v0.9.88/xibe-windows-x86_64.exe#/xibe.exe",
-            "hash": "7ead0541613f104463110413955603888451dddd56e2fc44b1a0a5ab69915d11"
+            "url": "https://github.com/xibe-ai/xibe/releases/download/v0.9.89/xibe-windows-x86_64.exe#/xibe.exe",
+            "hash": "024833a690b1ba9872ab3c888e8bdc537b78f6f4ec825691d1c84ee246de5d28"
         }
     },
     "bin": ["xibe.exe", ["xibe.exe", "agentty"]],
